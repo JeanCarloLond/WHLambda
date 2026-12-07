@@ -27,10 +27,10 @@ sqldelight = "2.4.1"
 # Quality
 detekt = "1.23.8"
 detekt-kotlin = "2.0.21"
-compose-rules = "0.6.8"
+compose-rules = "0.6.10"
 ktlint = "1.8.0"
 kover = "0.9.11"
-spotless = "8.10.4"
+spotless = "8.12.0"
 
 [libraries]
 # Compose Multiplatform
